@@ -1,0 +1,6 @@
+{
+  "name": "SproutQuest",
+  "description": "A playful family habit tracker where kids complete daily quests with video proof, earn coins for their virtual pet and reward shop, and parents review and approve submissions.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
